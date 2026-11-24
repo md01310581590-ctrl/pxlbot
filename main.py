@@ -31,7 +31,7 @@ async def main():
     dp.include_router(router)
 
     print("\n" + "="*60)
-    print("👾 PXLBOT STUDIOS BOT ЗАПУЩЕН И ГОТОВ К РАБОТЕ!")
+    print("PXL STUDIO BOT ЗАПУЩЕН И ГОТОВ К РАБОТЕ!")
     print(f"Администратор (ID для заявок): {ADMIN_ID}")
     print("Нажмите Ctrl + C для остановки бота")
     print("="*60 + "\n")
