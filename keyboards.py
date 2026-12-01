@@ -7,7 +7,7 @@ def get_founder_url() -> str:
     return f"https://t.me/{username.replace('@', '')}"
 
 def get_channel_url() -> str:
-    return CHANNEL_URL or "https://t.me/pxlbot_studios"
+    return CHANNEL_URL or "https://t.me/pxl_studio"
 
 def get_main_menu_kb(is_admin: bool = False) -> InlineKeyboardMarkup:
     rows = [
@@ -39,7 +39,7 @@ def get_main_menu_kb(is_admin: bool = False) -> InlineKeyboardMarkup:
         ],
         [
             InlineKeyboardButton(
-                text="📅 Записаться на 20-мин аудит маржи",
+                text="📅 Записаться на 20-мин аудит",
                 callback_data="start_audit_order"
             )
         ],
@@ -47,12 +47,6 @@ def get_main_menu_kb(is_admin: bool = False) -> InlineKeyboardMarkup:
             InlineKeyboardButton(
                 text="📢 Наш Telegram-канал",
                 url=get_channel_url()
-            )
-        ],
-        [
-            InlineKeyboardButton(
-                text="👤 Связаться с руководителем студии",
-                url=get_founder_url()
             )
         ]
     ]

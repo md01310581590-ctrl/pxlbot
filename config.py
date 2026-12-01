@@ -14,7 +14,7 @@ BOT_TOKEN = (
 
 ADMIN_ID_RAW = (os.getenv("ADMIN_ID") or "1850174341").strip()
 FOUNDER_USERNAME = (os.getenv("FOUNDER_USERNAME") or "Nicky_pxl").strip().replace("@", "")
-CHANNEL_URL = (os.getenv("CHANNEL_URL") or "https://t.me/pxlbot_studios").strip()
+CHANNEL_URL = (os.getenv("CHANNEL_URL") or "https://t.me/pxl_studio").strip()
 
 try:
     ADMIN_ID = int(ADMIN_ID_RAW)
